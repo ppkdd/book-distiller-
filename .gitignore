@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# 临时文件
+book_text.txt
+stage*.txt
+*.json.bak
+
+# macOS
+.DS_Store
+
+# 敏感信息
+.env
+*.env
